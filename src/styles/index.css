@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: theme('fontFamily.body');
+    background-color: #FEF9F1;
+    color: #1D1C17;
+  }
+
+  .tamil-script,
+  :lang(ta) {
+    font-family: theme('fontFamily.tamil');
+  }
+}
